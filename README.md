@@ -4,7 +4,7 @@ A real-time particle system controlled entirely by hand gestures, tracked live t
 
 Built with **OpenCV** + **MediaPipe** (Hand Landmarker / Tasks API) + plain Python physics.
 
-## Gestures
+## Gestures 
 
 | Gesture | Effect |
 |---|---|
